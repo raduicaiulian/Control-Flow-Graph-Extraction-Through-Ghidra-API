@@ -6,11 +6,9 @@ I am modifying the scripts in order to make them quickly usable and to separate 
 
 ## Requirements
 * Ghidra
-* The following Python packages
+* Install the required Python packages by rumnign the following command after creating and enabling the venv
   ```
-  pyghidra
-  networkx
-  pydot
+  pip install -r requirements.txt
   ```
 
 ## Usage:
